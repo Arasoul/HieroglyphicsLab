@@ -1,0 +1,175 @@
+# ============================================================================
+# EGYPTIAN ARTIFACT VIEWER - GITIGNORE
+# For Visual Studio C++ Project with OpenGL
+# ============================================================================
+
+# ============================================================================
+# VISUAL STUDIO
+# ============================================================================
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio cache/options directory
+.vs/
+
+# Visual C++ cache files
+ipch/
+*.aps
+*.ncb
+*.opendb
+*.opensdf
+*.sdf
+*.cachefile
+*.VC.db
+*.VC.VC.opendb
+
+# Build Results
+*.ilk
+*.meta
+*.obj
+*.iobj
+*.pch
+*.pdb
+*.ipdb
+*.pgc
+*.pgd
+*.rsp
+*.sbr
+*.tlb
+*.tli
+*.tlh
+*.tmp
+*.tmp_proj
+*_wpftmp.csproj
+*.log
+*.tlog
+*.vspscc
+*.vssscc
+.builds
+*.pidb
+*.svclog
+*.scc
+
+# Visual Studio profiler
+*.psess
+*.vsp
+*.vspx
+*.sap
+
+# ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# Visual Studio 6 files
+*.plg
+*.opt
+*.vbw
+*.vbp
+*.dsw
+*.dsp
+*.ncb
+*.aps
+
+# NuGet Packages
+*.nupkg
+*.snupkg
+**/[Pp]ackages/*
+*.nuget.props
+*.nuget.targets
+
+# Windows Installer files
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+
+# ============================================================================
+# PROJECT-SPECIFIC
+# ============================================================================
+
+# Generated data files (user creates these)
+annotations.json
+measurements.json
+
+# Compiled executables
+*.exe
+
+# ============================================================================
+# HELPER/GUIDE FILES (DON'T UPLOAD TO GITHUB)
+# ============================================================================
+
+# GitHub preparation helper files
+ADD_SCREENSHOT.md
+SCREENSHOTS_INFO.md
+UPLOAD_COMMANDS.md
+UPLOAD_NOW.md
+_GITHUB_READY.md
+GITHUB_UPLOAD_GUIDE.md
+
+# Development/debugging guides
+CRASH_FIX_FINAL.md
+DIAGNOSTICS.md
+OBJ_INTEGRATION_GUIDE.md
+REFACTORING_SUMMARY.md
+SHADER_CONTRACT.md
+TEXTURE_FIX_GUIDE.md
+QUICK_REFERENCE.md
+
+# Word format version (redundant with markdown)
+PROJECT_GUIDE_WORD_FORMAT.txt
+
+# ============================================================================
+# OPERATING SYSTEM
+# ============================================================================
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+
+# Linux
+*~
+.directory
+.Trash-*
+.nfs*
+
+# ============================================================================
+# END OF GITIGNORE
+# ============================================================================
